@@ -808,5 +808,92 @@
         "prize": "No"
       }
     ]
+  },
+  {
+    "draw_date": "2026-11-28",
+    "result": {
+      "date": "2026-11-28",
+      "white": [
+        1,
+        25,
+        38,
+        44,
+        67
+      ],
+      "ball": 2
+    },
+    "picks_made_after": "2026-11-25",
+    "tickets": [
+      {
+        "method": "Top scores",
+        "white": [
+          14,
+          16,
+          30,
+          59,
+          64
+        ],
+        "ball": 3,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          8,
+          30,
+          42,
+          55,
+          64
+        ],
+        "ball": 13,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          14,
+          15,
+          27,
+          39,
+          55
+        ],
+        "ball": 9,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          13,
+          31,
+          49,
+          50,
+          60
+        ],
+        "ball": 9,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          21,
+          24,
+          49,
+          54,
+          64
+        ],
+        "ball": 14,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      }
+    ]
   }
 ]
