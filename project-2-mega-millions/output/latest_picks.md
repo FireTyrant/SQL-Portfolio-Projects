@@ -1,6 +1,6 @@
 # Mega Millions picks for the next draw
 
-_Generated 2026-11-29 18:24 UTC from **2,561 draws** (2002-05-17 to 2026-11-27): 805 from ny_2002_2010, 1,756 from megamillions_com._
+_Generated 2026-12-01 04:44 UTC from **2,561 draws** (2002-05-17 to 2026-11-27): 805 from ny_2002_2010, 1,756 from megamillions_com._
 
 **Latest draw (2026-11-27):** 08 16 18 33 48  Mega Ball **19**
 
