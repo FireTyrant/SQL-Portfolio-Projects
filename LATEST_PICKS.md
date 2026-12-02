@@ -23,12 +23,12 @@ Result: **11 26 29 31 52**, Mega Ball **10**
 | # | White balls | Mega Ball |
 |---:|---|---:|
 | 1 | **17 36 43 47 51** | **12** |
-| 2 | **28 30 47 61 63** | **12** |
+| 2 | **28 47 50 61 63** | **12** |
 | 3 | **03 30 46 56 64** | **09** |
 | 4 | **21 26 27 31 51** | **20** |
 | 5 | **39 46 50 57 58** | **17** |
 
-Based on 2,561 draws since Fri May 17, 2002. Full report: [project-2-mega-millions/output/latest_picks.md](project-2-mega-millions/output/latest_picks.md)
+Based on 2,562 draws since Fri May 17, 2002. Full report: [project-2-mega-millions/output/latest_picks.md](project-2-mega-millions/output/latest_picks.md)
 
 ### Powerball: Wed Dec 2, 2026 at 10:59 PM ET
 
