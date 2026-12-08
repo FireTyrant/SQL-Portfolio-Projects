@@ -3,18 +3,18 @@
 Updated automatically every morning after a Mega Millions or Powerball draw, using results pulled
 directly from [megamillions.com](https://www.megamillions.com/) and [powerball.com](https://www.powerball.com/).
 
-## Most recent draw: Powerball, Sat Dec 5, 2026
+## Most recent draw: Powerball, Mon Dec 7, 2026
 
-Result: **03 08 36 38 44**, Powerball **07**  
+Result: **03 06 19 60 69**, Powerball **19**  
 🟢 = matched, 🔴 = didn't match
 
 | # | White balls | Powerball | Matches | Prize |
 |---:|---|---|---|---|
 | 1 | 🔴14 🔴30 🔴59 🔴64 🔴65 | 🔴14 | 0 | No |
-| 2 | 🔴06 🔴16 🔴20 🔴55 🔴59 | 🔴23 | 0 | No |
-| 3 | 🔴04 🔴14 🔴30 🔴50 🔴57 | 🔴14 | 0 | No |
-| 4 | 🔴04 🔴48 🔴49 🔴61 🔴64 | 🔴26 | 0 | No |
-| 5 | 🔴04 🔴10 🔴45 🔴52 🔴58 | 🔴03 | 0 | No |
+| 2 | 🔴13 🔴14 🔴36 🔴52 🔴64 | 🔴08 | 0 | No |
+| 3 | 🟢**03** 🔴13 🔴16 🔴30 🔴45 | 🔴09 | 1 white | No |
+| 4 | 🔴14 🔴25 🔴41 🔴57 🔴65 | 🔴13 | 0 | No |
+| 5 | 🔴01 🔴20 🔴30 🔴38 🔴50 | 🔴12 | 0 | No |
 
 ## Next picks
 
@@ -30,22 +30,22 @@ Result: **03 08 36 38 44**, Powerball **07**
 
 Based on 2,563 draws since Fri May 17, 2002. Full report: [project-2-mega-millions/output/latest_picks.md](project-2-mega-millions/output/latest_picks.md)
 
-### Powerball: Mon Dec 7, 2026 at 10:59 PM ET
+### Powerball: Wed Dec 9, 2026 at 10:59 PM ET
 
 | # | White balls | Powerball |
 |---:|---|---:|
 | 1 | **14 30 59 64 65** | **14** |
-| 2 | **13 14 36 52 64** | **08** |
-| 3 | **03 13 16 30 45** | **09** |
-| 4 | **14 25 41 57 65** | **13** |
-| 5 | **01 20 30 38 50** | **12** |
+| 2 | **12 13 25 27 65** | **13** |
+| 3 | **04 26 30 47 59** | **03** |
+| 4 | **13 14 44 57 58** | **03** |
+| 5 | **13 15 45 50 66** | **23** |
 
-Based on 3,890 draws since Wed Apr 22, 1992. Full report: [project-3-powerball/output/latest_picks.md](project-3-powerball/output/latest_picks.md)
+Based on 3,891 draws since Wed Apr 22, 1992. Full report: [project-3-powerball/output/latest_picks.md](project-3-powerball/output/latest_picks.md)
 
 ## Running totals
 
 - **Mega Millions** (9 draws, 45 tickets): 15 white-ball matches (0.33 per ticket; pure chance is 0.36), 1 Mega Ball match, 1 prize.
-- **Powerball** (13 draws, 65 tickets): 15 white-ball matches (0.23 per ticket; pure chance is 0.36), 0 Powerball matches, 0 prizes.
+- **Powerball** (14 draws, 70 tickets): 16 white-ball matches (0.23 per ticket; pure chance is 0.36), 0 Powerball matches, 0 prizes.
 
 <details><summary>Earlier check: Mega Millions, Fri Dec 4, 2026</summary>
 
