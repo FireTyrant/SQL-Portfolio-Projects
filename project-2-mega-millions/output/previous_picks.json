@@ -1,42 +1,31 @@
 {
   "game": "Mega Millions",
   "ball_name": "Mega Ball",
-  "draws_used": 2562,
+  "draws_used": 2563,
   "first_draw": "2002-05-17",
   "latest_draw": {
-    "date": "2026-12-01",
+    "date": "2026-12-04",
     "white": [
-      11,
-      26,
-      29,
-      31,
-      52
+      10,
+      17,
+      23,
+      33,
+      49
     ],
-    "ball": 10
+    "ball": 13
   },
   "next_draw": {
-    "date": "2026-12-04",
+    "date": "2026-12-08",
     "time": "11:00 PM ET"
   },
   "tickets": [
     {
       "method": "Top scores",
       "white": [
-        17,
         36,
         43,
         47,
-        51
-      ],
-      "ball": 12
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        28,
-        47,
-        50,
-        61,
+        51,
         63
       ],
       "ball": 12
@@ -44,49 +33,49 @@
     {
       "method": "Weighted",
       "white": [
-        3,
-        30,
-        46,
-        56,
-        64
-      ],
-      "ball": 9
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        21,
-        26,
-        27,
-        31,
-        51
-      ],
-      "ball": 20
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        39,
-        46,
-        50,
-        57,
-        58
-      ],
-      "ball": 17
-    }
-  ],
-  "recent_draws": [
-    {
-      "date": "2026-09-25",
-      "white": [
-        25,
-        57,
-        58,
-        67,
-        68
+        16,
+        43,
+        47,
+        60,
+        63
       ],
       "ball": 16
     },
+    {
+      "method": "Weighted",
+      "white": [
+        20,
+        21,
+        37,
+        43,
+        48
+      ],
+      "ball": 17
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        11,
+        22,
+        30,
+        32,
+        40
+      ],
+      "ball": 12
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        9,
+        11,
+        14,
+        37,
+        68
+      ],
+      "ball": 2
+    }
+  ],
+  "recent_draws": [
     {
       "date": "2026-09-29",
       "white": [
@@ -295,6 +284,17 @@
         52
       ],
       "ball": 10
+    },
+    {
+      "date": "2026-12-04",
+      "white": [
+        10,
+        17,
+        23,
+        33,
+        49
+      ],
+      "ball": 13
     }
   ]
 }
