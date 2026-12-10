@@ -1,21 +1,21 @@
 {
   "game": "Powerball",
   "ball_name": "Powerball",
-  "draws_used": 3891,
+  "draws_used": 3892,
   "first_draw": "1992-04-22",
   "latest_draw": {
-    "date": "2026-12-07",
+    "date": "2026-12-09",
     "white": [
-      3,
-      6,
+      11,
       19,
-      60,
-      69
+      46,
+      47,
+      60
     ],
-    "ball": 19
+    "ball": 5
   },
   "next_draw": {
-    "date": "2026-12-09",
+    "date": "2026-12-12",
     "time": "10:59 PM ET"
   },
   "tickets": [
@@ -33,60 +33,49 @@
     {
       "method": "Weighted",
       "white": [
-        12,
-        13,
-        25,
-        27,
-        65
-      ],
-      "ball": 13
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        4,
-        26,
-        30,
+        3,
+        24,
+        42,
         47,
-        59
+        53
       ],
-      "ball": 3
+      "ball": 20
     },
     {
       "method": "Weighted",
       "white": [
-        13,
-        14,
-        44,
-        57,
-        58
-      ],
-      "ball": 3
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        13,
         15,
-        45,
-        50,
-        66
+        20,
+        21,
+        31,
+        53
       ],
-      "ball": 23
+      "ball": 7
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        16,
+        35,
+        44,
+        64,
+        67
+      ],
+      "ball": 25
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        2,
+        15,
+        52,
+        55,
+        56
+      ],
+      "ball": 20
     }
   ],
   "recent_draws": [
-    {
-      "date": "2026-10-24",
-      "white": [
-        4,
-        5,
-        15,
-        19,
-        55
-      ],
-      "ball": 19
-    },
     {
       "date": "2026-10-26",
       "white": [
@@ -295,6 +284,17 @@
         69
       ],
       "ball": 19
+    },
+    {
+      "date": "2026-12-09",
+      "white": [
+        11,
+        19,
+        46,
+        47,
+        60
+      ],
+      "ball": 5
     }
   ]
 }
