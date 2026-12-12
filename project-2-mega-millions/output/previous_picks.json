@@ -1,30 +1,30 @@
 {
   "game": "Mega Millions",
   "ball_name": "Mega Ball",
-  "draws_used": 2563,
+  "draws_used": 2564,
   "first_draw": "2002-05-17",
   "latest_draw": {
-    "date": "2026-12-04",
+    "date": "2026-12-08",
     "white": [
-      10,
-      17,
-      23,
-      33,
-      49
+      29,
+      32,
+      42,
+      45,
+      57
     ],
-    "ball": 13
+    "ball": 15
   },
   "next_draw": {
-    "date": "2026-12-08",
+    "date": "2026-12-11",
     "time": "11:00 PM ET"
   },
   "tickets": [
     {
       "method": "Top scores",
       "white": [
+        30,
         36,
         43,
-        47,
         51,
         63
       ],
@@ -33,60 +33,49 @@
     {
       "method": "Weighted",
       "white": [
-        16,
-        43,
-        47,
-        60,
-        63
+        38,
+        53,
+        55,
+        58,
+        59
+      ],
+      "ball": 3
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        1,
+        17,
+        25,
+        49,
+        55
       ],
       "ball": 16
     },
     {
       "method": "Weighted",
       "white": [
-        20,
-        21,
-        37,
-        43,
-        48
-      ],
-      "ball": 17
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        11,
         22,
-        30,
-        32,
-        40
+        36,
+        39,
+        48,
+        62
       ],
-      "ball": 12
+      "ball": 7
     },
     {
       "method": "Weighted",
       "white": [
-        9,
-        11,
-        14,
-        37,
-        68
+        3,
+        27,
+        36,
+        48,
+        63
       ],
-      "ball": 2
+      "ball": 3
     }
   ],
   "recent_draws": [
-    {
-      "date": "2026-09-29",
-      "white": [
-        10,
-        15,
-        16,
-        27,
-        64
-      ],
-      "ball": 23
-    },
     {
       "date": "2026-10-02",
       "white": [
@@ -295,6 +284,17 @@
         49
       ],
       "ball": 13
+    },
+    {
+      "date": "2026-12-08",
+      "white": [
+        29,
+        32,
+        42,
+        45,
+        57
+      ],
+      "ball": 15
     }
   ]
 }
