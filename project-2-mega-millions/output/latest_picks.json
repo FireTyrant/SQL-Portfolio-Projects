@@ -1,21 +1,21 @@
 {
   "game": "Mega Millions",
   "ball_name": "Mega Ball",
-  "draws_used": 2565,
+  "draws_used": 2564,
   "first_draw": "2002-05-17",
   "latest_draw": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "white": [
       10,
-      19,
-      33,
-      40,
-      41
+      22,
+      24,
+      58,
+      60
     ],
-    "ball": 1
+    "ball": 6
   },
   "next_draw": {
-    "date": "2026-12-15",
+    "date": "2026-12-18",
     "time": "11:00 PM ET"
   },
   "tickets": [
@@ -33,60 +33,49 @@
     {
       "method": "Weighted",
       "white": [
-        2,
-        5,
-        34,
-        50,
-        51
-      ],
-      "ball": 23
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        22,
-        49,
-        56,
-        63,
-        69
-      ],
-      "ball": 6
-    },
-    {
-      "method": "Weighted",
-      "white": [
         9,
-        11,
-        19,
-        47,
-        58
+        20,
+        21,
+        26,
+        42
       ],
-      "ball": 12
+      "ball": 14
     },
     {
       "method": "Weighted",
       "white": [
-        3,
-        7,
-        36,
+        16,
+        21,
         50,
-        59
+        51,
+        57
       ],
-      "ball": 23
+      "ball": 24
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        10,
+        21,
+        26,
+        27,
+        30
+      ],
+      "ball": 16
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        16,
+        34,
+        43,
+        51,
+        60
+      ],
+      "ball": 19
     }
   ],
   "recent_draws": [
-    {
-      "date": "2026-10-06",
-      "white": [
-        26,
-        32,
-        42,
-        51,
-        54
-      ],
-      "ball": 22
-    },
     {
       "date": "2026-10-09",
       "white": [
@@ -295,6 +284,17 @@
         41
       ],
       "ball": 1
+    },
+    {
+      "date": "2026-12-15",
+      "white": [
+        10,
+        22,
+        24,
+        58,
+        60
+      ],
+      "ball": 6
     }
   ]
 }
