@@ -1,7 +1,7 @@
 {
   "game": "Mega Millions",
   "ball_name": "Mega Ball",
-  "draws_used": 2564,
+  "draws_used": 2566,
   "first_draw": "2002-05-17",
   "latest_draw": {
     "date": "2026-12-15",
@@ -34,21 +34,21 @@
       "method": "Weighted",
       "white": [
         9,
-        20,
         21,
         26,
-        42
+        55,
+        63
       ],
       "ball": 14
     },
     {
       "method": "Weighted",
       "white": [
+        11,
         16,
         21,
         50,
-        51,
-        57
+        51
       ],
       "ball": 24
     },
