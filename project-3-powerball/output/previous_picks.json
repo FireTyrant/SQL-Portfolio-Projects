@@ -1,21 +1,21 @@
 {
   "game": "Powerball",
   "ball_name": "Powerball",
-  "draws_used": 3893,
+  "draws_used": 3894,
   "first_draw": "1992-04-22",
   "latest_draw": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "white": [
-      19,
-      33,
-      51,
-      54,
-      55
+      1,
+      2,
+      49,
+      55,
+      56
     ],
-    "ball": 25
+    "ball": 11
   },
   "next_draw": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "time": "10:59 PM ET"
   },
   "tickets": [
@@ -24,7 +24,7 @@
       "white": [
         14,
         16,
-        59,
+        44,
         64,
         65
       ],
@@ -34,59 +34,48 @@
       "method": "Weighted",
       "white": [
         4,
-        42,
-        51,
-        59,
-        68
+        30,
+        34,
+        35,
+        64
       ],
-      "ball": 1
+      "ball": 15
     },
     {
       "method": "Weighted",
       "white": [
-        13,
-        24,
-        29,
-        57,
+        12,
+        14,
+        21,
+        44,
+        52
+      ],
+      "ball": 9
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        16,
+        26,
+        38,
+        52,
         59
       ],
-      "ball": 18
+      "ball": 14
     },
     {
       "method": "Weighted",
       "white": [
         9,
-        21,
-        45,
-        58,
-        59
+        14,
+        32,
+        43,
+        64
       ],
-      "ball": 18
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        3,
-        13,
-        31,
-        42,
-        61
-      ],
-      "ball": 14
+      "ball": 21
     }
   ],
   "recent_draws": [
-    {
-      "date": "2026-10-28",
-      "white": [
-        11,
-        13,
-        16,
-        47,
-        60
-      ],
-      "ball": 13
-    },
     {
       "date": "2026-10-31",
       "white": [
@@ -295,6 +284,17 @@
         55
       ],
       "ball": 25
+    },
+    {
+      "date": "2026-12-14",
+      "white": [
+        1,
+        2,
+        49,
+        55,
+        56
+      ],
+      "ball": 11
     }
   ]
 }
