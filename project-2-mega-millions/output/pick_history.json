@@ -1168,5 +1168,92 @@
         "prize": "No"
       }
     ]
+  },
+  {
+    "draw_date": "2026-12-22",
+    "result": {
+      "date": "2026-12-22",
+      "white": [
+        13,
+        17,
+        20,
+        32,
+        50
+      ],
+      "ball": 20
+    },
+    "picks_made_after": "2026-12-18",
+    "tickets": [
+      {
+        "method": "Top scores",
+        "white": [
+          30,
+          36,
+          43,
+          51,
+          68
+        ],
+        "ball": 12,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          36,
+          39,
+          59,
+          63,
+          69
+        ],
+        "ball": 16,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          4,
+          14,
+          39,
+          42,
+          59
+        ],
+        "ball": 23,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          35,
+          36,
+          49,
+          56,
+          67
+        ],
+        "ball": 24,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted",
+        "white": [
+          18,
+          40,
+          56,
+          58,
+          59
+        ],
+        "ball": 12,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      }
+    ]
   }
 ]
