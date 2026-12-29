@@ -1,21 +1,21 @@
 {
   "game": "Powerball",
   "ball_name": "Powerball",
-  "draws_used": 3898,
+  "draws_used": 3899,
   "first_draw": "1992-04-22",
   "latest_draw": {
-    "date": "2026-12-23",
+    "date": "2026-12-26",
     "white": [
-      31,
-      41,
-      46,
-      55,
-      64
+      27,
+      40,
+      52,
+      65,
+      66
     ],
-    "ball": 19
+    "ball": 3
   },
   "next_draw": {
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "time": "10:59 PM ET"
   },
   "tickets": [
@@ -33,60 +33,49 @@
     {
       "method": "Weighted",
       "white": [
-        14,
-        18,
-        20,
-        37,
-        59
-      ],
-      "ball": 3
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        9,
-        19,
-        33,
-        37,
-        42
-      ],
-      "ball": 2
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        14,
-        24,
-        27,
-        37,
-        62
-      ],
-      "ball": 13
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        4,
-        14,
-        20,
-        40,
-        42
-      ],
-      "ball": 12
-    }
-  ],
-  "recent_draws": [
-    {
-      "date": "2026-11-09",
-      "white": [
         13,
-        34,
-        41,
-        45,
-        48
+        32,
+        40,
+        46,
+        51
+      ],
+      "ball": 6
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        12,
+        13,
+        26,
+        48,
+        68
       ],
       "ball": 25
     },
+    {
+      "method": "Weighted",
+      "white": [
+        1,
+        10,
+        35,
+        38,
+        62
+      ],
+      "ball": 7
+    },
+    {
+      "method": "Weighted",
+      "white": [
+        8,
+        16,
+        46,
+        50,
+        59
+      ],
+      "ball": 9
+    }
+  ],
+  "recent_draws": [
     {
       "date": "2026-11-11",
       "white": [
@@ -295,6 +284,17 @@
         64
       ],
       "ball": 19
+    },
+    {
+      "date": "2026-12-26",
+      "white": [
+        27,
+        40,
+        52,
+        65,
+        66
+      ],
+      "ball": 3
     }
   ]
 }
