@@ -157,7 +157,7 @@ def main():
     lines += [
         "---",
         "",
-        "Ticket 1 in each game uses the top-scoring numbers; tickets 2-5 are weighted-random picks. Every combination",
+        "Ticket 1 in each game uses the top-scoring numbers; tickets 2-5 are weighted-random picks that never repeat a number already on another ticket, so the five tickets cover as many numbers as possible. Every combination",
         "has the same odds of winning: past draws don't predict future ones. Play for fun.",
         "",
     ]

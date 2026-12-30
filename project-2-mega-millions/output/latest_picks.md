@@ -1,6 +1,6 @@
 # Mega Millions picks for the next draw
 
-_Generated 2026-12-29 18:24 UTC from **2,569 draws** (2002-05-17 to 2026-12-25): 805 from ny_2002_2010, 1,764 from megamillions_com._
+_Generated 2026-12-30 04:38 UTC from **2,569 draws** (2002-05-17 to 2026-12-25): 805 from ny_2002_2010, 1,764 from megamillions_com._
 
 **Latest draw (2026-12-25):** 03 18 30 42 65  Mega Ball **06**
 
@@ -11,10 +11,10 @@ _Generated 2026-12-29 18:24 UTC from **2,569 draws** (2002-05-17 to 2026-12-25):
 | # | Method | White balls | Mega Ball |
 |---:|---|---|---:|
 | 1 | Top scores | **36 43 51 56 66** | **12** |
-| 2 | Weighted | **27 32 55 63 65** | **12** |
-| 3 | Weighted | **01 04 34 43 48** | **23** |
-| 4 | Weighted | **11 41 45 63 68** | **12** |
-| 5 | Weighted | **34 47 60 62 64** | **12** |
+| 2 | Weighted, no repeats | **02 20 35 61 65** | **07** |
+| 3 | Weighted, no repeats | **07 10 22 49 53** | **09** |
+| 4 | Weighted, no repeats | **18 30 47 64 67** | **03** |
+| 5 | Weighted, no repeats | **33 39 42 60 70** | **24** |
 
 ## Top white balls (1-70)
 
