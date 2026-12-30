@@ -1,6 +1,6 @@
 # Powerball picks for the next draw
 
-_Generated 2026-12-29 18:25 UTC from **3,900 draws** (1992-04-22 to 2026-12-28): 3,323 from powerball_com, 577 from archive_1992_1997._
+_Generated 2026-12-30 04:38 UTC from **3,900 draws** (1992-04-22 to 2026-12-28): 3,323 from powerball_com, 577 from archive_1992_1997._
 
 **Latest draw (2026-12-28):** 12 39 40 43 53  Powerball **18**
 
@@ -11,10 +11,10 @@ _Generated 2026-12-29 18:25 UTC from **3,900 draws** (1992-04-22 to 2026-12-28):
 | # | Method | White balls | Powerball |
 |---:|---|---|---:|
 | 1 | Top scores | **14 16 21 44 59** | **14** |
-| 2 | Weighted | **05 13 14 24 37** | **01** |
-| 3 | Weighted | **40 44 50 59 61** | **02** |
-| 4 | Weighted | **01 16 17 59 61** | **02** |
-| 5 | Weighted | **19 50 57 60 61** | **14** |
+| 2 | Weighted, no repeats | **05 09 29 61 63** | **24** |
+| 3 | Weighted, no repeats | **04 06 42 45 64** | **19** |
+| 4 | Weighted, no repeats | **03 13 35 48 55** | **02** |
+| 5 | Weighted, no repeats | **08 37 51 65 69** | **20** |
 
 ## Top white balls (1-69)
 

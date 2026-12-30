@@ -174,14 +174,23 @@ def weighted_sample(stats: list[dict], k: int, rng: random.Random, sharpness: fl
 
 
 def make_tickets(whites, megas, count, rng) -> list[tuple[str, list[int], int]]:
+    """Ticket 1 is the top scores. Tickets 2+ are weighted picks that never repeat a
+    white ball or ball number already used, so the tickets cover as many different
+    numbers as possible (more draws with at least one match; same average)."""
     tickets = [("Top scores", sorted(s["number"] for s in whites[:5]), megas[0]["number"])]
-    seen = {tuple(tickets[0][1]) + (tickets[0][2],)}
+    used_w, used_b = set(tickets[0][1]), {tickets[0][2]}
     while len(tickets) < count:
-        w = weighted_sample(whites, 5, rng)
-        m = weighted_sample(megas, 1, rng)[0]
-        if tuple(w) + (m,) not in seen:
-            seen.add(tuple(w) + (m,))
-            tickets.append(("Weighted", w, m))
+        pool_w = [s for s in whites if s["number"] not in used_w]
+        pool_b = [s for s in megas if s["number"] not in used_b]
+        if len(pool_w) < 5:  # every number used: start a fresh round
+            used_w, pool_w = set(), list(whites)
+        if not pool_b:
+            used_b, pool_b = set(), list(megas)
+        w = weighted_sample(pool_w, 5, rng)
+        m = weighted_sample(pool_b, 1, rng)[0]
+        used_w.update(w)
+        used_b.add(m)
+        tickets.append(("Weighted, no repeats", w, m))
     return tickets
 
 

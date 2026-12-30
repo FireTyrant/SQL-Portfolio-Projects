@@ -23,10 +23,10 @@ Result: **12 39 40 43 53**, Powerball **18**
 | # | White balls | Mega Ball |
 |---:|---|---:|
 | 1 | **36 43 51 56 66** | **12** |
-| 2 | **27 32 55 63 65** | **12** |
-| 3 | **01 04 34 43 48** | **23** |
-| 4 | **11 41 45 63 68** | **12** |
-| 5 | **34 47 60 62 64** | **12** |
+| 2 | **02 20 35 61 65** | **07** |
+| 3 | **07 10 22 49 53** | **09** |
+| 4 | **18 30 47 64 67** | **03** |
+| 5 | **33 39 42 60 70** | **24** |
 
 Based on 2,569 draws since Fri May 17, 2002. Full report: [project-2-mega-millions/output/latest_picks.md](project-2-mega-millions/output/latest_picks.md)
 
@@ -35,10 +35,10 @@ Based on 2,569 draws since Fri May 17, 2002. Full report: [project-2-mega-millio
 | # | White balls | Powerball |
 |---:|---|---:|
 | 1 | **14 16 21 44 59** | **14** |
-| 2 | **05 13 14 24 37** | **01** |
-| 3 | **40 44 50 59 61** | **02** |
-| 4 | **01 16 17 59 61** | **02** |
-| 5 | **19 50 57 60 61** | **14** |
+| 2 | **05 09 29 61 63** | **24** |
+| 3 | **04 06 42 45 64** | **19** |
+| 4 | **03 13 35 48 55** | **02** |
+| 5 | **08 37 51 65 69** | **20** |
 
 Based on 3,900 draws since Wed Apr 22, 1992. Full report: [project-3-powerball/output/latest_picks.md](project-3-powerball/output/latest_picks.md)
 
@@ -64,5 +64,5 @@ Result: **03 18 30 42 65**, Mega Ball **06**
 
 ---
 
-Ticket 1 in each game uses the top-scoring numbers; tickets 2-5 are weighted-random picks. Every combination
+Ticket 1 in each game uses the top-scoring numbers; tickets 2-5 are weighted-random picks that never repeat a number already on another ticket, so the five tickets cover as many numbers as possible. Every combination
 has the same odds of winning: past draws don't predict future ones. Play for fun.

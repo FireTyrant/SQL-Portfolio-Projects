@@ -31,48 +31,48 @@
       "ball": 12
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
-        27,
-        32,
-        55,
-        63,
+        2,
+        20,
+        35,
+        61,
         65
       ],
-      "ball": 12
+      "ball": 7
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
-        1,
-        4,
-        34,
-        43,
-        48
+        7,
+        10,
+        22,
+        49,
+        53
       ],
-      "ball": 23
+      "ball": 9
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
-        11,
-        41,
-        45,
-        63,
-        68
-      ],
-      "ball": 12
-    },
-    {
-      "method": "Weighted",
-      "white": [
-        34,
+        18,
+        30,
         47,
-        60,
-        62,
-        64
+        64,
+        67
       ],
-      "ball": 12
+      "ball": 3
+    },
+    {
+      "method": "Weighted, no repeats",
+      "white": [
+        33,
+        39,
+        42,
+        60,
+        70
+      ],
+      "ball": 24
     }
   ],
   "recent_draws": [
