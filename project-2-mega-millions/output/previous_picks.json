@@ -1,92 +1,81 @@
 {
   "game": "Mega Millions",
   "ball_name": "Mega Ball",
-  "draws_used": 2568,
+  "draws_used": 2569,
   "first_draw": "2002-05-17",
   "latest_draw": {
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "white": [
-      13,
-      17,
-      20,
-      32,
-      50
+      3,
+      18,
+      30,
+      42,
+      65
     ],
-    "ball": 20
+    "ball": 6
   },
   "next_draw": {
-    "date": "2026-12-25",
+    "date": "2026-12-29",
     "time": "11:00 PM ET"
   },
   "tickets": [
     {
       "method": "Top scores",
       "white": [
-        30,
         36,
         43,
         51,
-        56
+        56,
+        66
       ],
       "ball": 12
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
-        34,
-        38,
-        40,
-        62,
-        66
+        2,
+        20,
+        35,
+        61,
+        65
       ],
-      "ball": 1
+      "ball": 7
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
+        7,
         10,
-        13,
         22,
-        28,
-        30
+        49,
+        53
       ],
-      "ball": 22
+      "ball": 9
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
+        18,
         30,
-        46,
-        51,
-        63,
-        68
+        47,
+        64,
+        67
       ],
-      "ball": 12
+      "ball": 3
     },
     {
-      "method": "Weighted",
+      "method": "Weighted, no repeats",
       "white": [
-        27,
-        29,
-        43,
-        45,
-        66
+        33,
+        39,
+        42,
+        60,
+        70
       ],
-      "ball": 21
+      "ball": 24
     }
   ],
   "recent_draws": [
-    {
-      "date": "2026-10-16",
-      "white": [
-        2,
-        15,
-        31,
-        41,
-        68
-      ],
-      "ball": 11
-    },
     {
       "date": "2026-10-20",
       "white": [
@@ -295,6 +284,17 @@
         50
       ],
       "ball": 20
+    },
+    {
+      "date": "2026-12-25",
+      "white": [
+        3,
+        18,
+        30,
+        42,
+        65
+      ],
+      "ball": 6
     }
   ]
 }

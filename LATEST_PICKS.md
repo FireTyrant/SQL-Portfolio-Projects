@@ -3,32 +3,32 @@
 Updated automatically every morning after a Mega Millions or Powerball draw, using results pulled
 directly from [megamillions.com](https://www.megamillions.com/) and [powerball.com](https://www.powerball.com/).
 
-## Most recent draw: Powerball, Mon Dec 28, 2026
+## Most recent draw: Mega Millions, Tue Dec 29, 2026
 
-Result: **12 39 40 43 53**, Powerball **18**  
+Result: **02 08 28 52 55**, Mega Ball **05**  
 🟢 = matched, 🔴 = didn't match
 
-| # | White balls | Powerball | Matches | Prize |
+| # | White balls | Mega Ball | Matches | Prize |
 |---:|---|---|---|---|
-| 1 | 🔴14 🔴16 🔴21 🔴44 🔴59 | 🔴14 | 0 | No |
-| 2 | 🔴13 🔴32 🟢**40** 🔴46 🔴51 | 🔴06 | 1 white | No |
-| 3 | 🟢**12** 🔴13 🔴26 🔴48 🔴68 | 🔴25 | 1 white | No |
-| 4 | 🔴01 🔴10 🔴35 🔴38 🔴62 | 🔴07 | 0 | No |
-| 5 | 🔴08 🔴16 🔴46 🔴50 🔴59 | 🔴09 | 0 | No |
+| 1 | 🔴36 🔴43 🔴51 🔴56 🔴66 | 🔴12 | 0 | No |
+| 2 | 🟢**02** 🔴20 🔴35 🔴61 🔴65 | 🔴07 | 1 white | No |
+| 3 | 🔴07 🔴10 🔴22 🔴49 🔴53 | 🔴09 | 0 | No |
+| 4 | 🔴18 🔴30 🔴47 🔴64 🔴67 | 🔴03 | 0 | No |
+| 5 | 🔴33 🔴39 🔴42 🔴60 🔴70 | 🔴24 | 0 | No |
 
 ## Next picks
 
-### Mega Millions: Tue Dec 29, 2026 at 11:00 PM ET
+### Mega Millions: Fri Jan 1, 2027 at 11:00 PM ET
 
 | # | White balls | Mega Ball |
 |---:|---|---:|
-| 1 | **36 43 51 56 66** | **12** |
-| 2 | **02 20 35 61 65** | **07** |
-| 3 | **07 10 22 49 53** | **09** |
-| 4 | **18 30 47 64 67** | **03** |
-| 5 | **33 39 42 60 70** | **24** |
+| 1 | **36 43 48 51 68** | **12** |
+| 2 | **13 32 50 55 62** | **07** |
+| 3 | **04 15 16 20 59** | **03** |
+| 4 | **02 10 42 54 63** | **16** |
+| 5 | **33 40 53 56 66** | **10** |
 
-Based on 2,569 draws since Fri May 17, 2002. Full report: [project-2-mega-millions/output/latest_picks.md](project-2-mega-millions/output/latest_picks.md)
+Based on 2,570 draws since Fri May 17, 2002. Full report: [project-2-mega-millions/output/latest_picks.md](project-2-mega-millions/output/latest_picks.md)
 
 ### Powerball: Wed Dec 30, 2026 at 10:59 PM ET
 
@@ -44,21 +44,21 @@ Based on 3,900 draws since Wed Apr 22, 1992. Full report: [project-3-powerball/o
 
 ## Running totals
 
-- **Mega Millions** (15 draws, 75 tickets): 23 white-ball matches (0.31 per ticket; pure chance is 0.36), 2 Mega Ball matches, 2 prizes.
+- **Mega Millions** (16 draws, 80 tickets): 24 white-ball matches (0.30 per ticket; pure chance is 0.36), 2 Mega Ball matches, 2 prizes.
 - **Powerball** (23 draws, 115 tickets): 34 white-ball matches (0.30 per ticket; pure chance is 0.36), 2 Powerball matches, 2 prizes.
 
-<details><summary>Earlier check: Mega Millions, Fri Dec 25, 2026</summary>
+<details><summary>Earlier check: Powerball, Mon Dec 28, 2026</summary>
 
-Result: **03 18 30 42 65**, Mega Ball **06**  
+Result: **12 39 40 43 53**, Powerball **18**  
 🟢 = matched, 🔴 = didn't match
 
-| # | White balls | Mega Ball | Matches | Prize |
+| # | White balls | Powerball | Matches | Prize |
 |---:|---|---|---|---|
-| 1 | 🟢**30** 🔴36 🔴43 🔴51 🔴56 | 🔴12 | 1 white | No |
-| 2 | 🔴34 🔴38 🔴40 🔴62 🔴66 | 🔴01 | 0 | No |
-| 3 | 🔴10 🔴13 🔴22 🔴28 🟢**30** | 🔴22 | 1 white | No |
-| 4 | 🟢**30** 🔴46 🔴51 🔴63 🔴68 | 🔴12 | 1 white | No |
-| 5 | 🔴27 🔴29 🔴43 🔴45 🔴66 | 🔴21 | 0 | No |
+| 1 | 🔴14 🔴16 🔴21 🔴44 🔴59 | 🔴14 | 0 | No |
+| 2 | 🔴13 🔴32 🟢**40** 🔴46 🔴51 | 🔴06 | 1 white | No |
+| 3 | 🟢**12** 🔴13 🔴26 🔴48 🔴68 | 🔴25 | 1 white | No |
+| 4 | 🔴01 🔴10 🔴35 🔴38 🔴62 | 🔴07 | 0 | No |
+| 5 | 🔴08 🔴16 🔴46 🔴50 🔴59 | 🔴09 | 0 | No |
 
 </details>
 
