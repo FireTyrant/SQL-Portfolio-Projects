@@ -1,21 +1,21 @@
 {
   "game": "Mega Millions",
   "ball_name": "Mega Ball",
-  "draws_used": 2569,
+  "draws_used": 2570,
   "first_draw": "2002-05-17",
   "latest_draw": {
-    "date": "2026-12-25",
+    "date": "2026-12-29",
     "white": [
-      3,
-      18,
-      30,
-      42,
-      65
+      2,
+      8,
+      28,
+      52,
+      55
     ],
-    "ball": 6
+    "ball": 5
   },
   "next_draw": {
-    "date": "2026-12-29",
+    "date": "2027-01-01",
     "time": "11:00 PM ET"
   },
   "tickets": [
@@ -24,69 +24,58 @@
       "white": [
         36,
         43,
+        48,
         51,
-        56,
-        66
+        68
       ],
       "ball": 12
     },
     {
       "method": "Weighted, no repeats",
       "white": [
-        2,
-        20,
-        35,
-        61,
-        65
+        13,
+        32,
+        50,
+        55,
+        62
       ],
       "ball": 7
     },
     {
       "method": "Weighted, no repeats",
       "white": [
-        7,
-        10,
-        22,
-        49,
-        53
-      ],
-      "ball": 9
-    },
-    {
-      "method": "Weighted, no repeats",
-      "white": [
-        18,
-        30,
-        47,
-        64,
-        67
+        4,
+        15,
+        16,
+        20,
+        59
       ],
       "ball": 3
     },
     {
       "method": "Weighted, no repeats",
       "white": [
-        33,
-        39,
+        2,
+        10,
         42,
-        60,
-        70
+        54,
+        63
       ],
-      "ball": 24
+      "ball": 16
+    },
+    {
+      "method": "Weighted, no repeats",
+      "white": [
+        33,
+        40,
+        53,
+        56,
+        66
+      ],
+      "ball": 10
     }
   ],
   "recent_draws": [
-    {
-      "date": "2026-10-20",
-      "white": [
-        13,
-        28,
-        33,
-        35,
-        48
-      ],
-      "ball": 3
-    },
     {
       "date": "2026-10-23",
       "white": [
@@ -295,6 +284,17 @@
         65
       ],
       "ball": 6
+    },
+    {
+      "date": "2026-12-29",
+      "white": [
+        2,
+        8,
+        28,
+        52,
+        55
+      ],
+      "ball": 5
     }
   ]
 }

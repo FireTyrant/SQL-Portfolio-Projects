@@ -1,6 +1,6 @@
 # Powerball picks for the next draw
 
-_Generated 2026-12-31 18:24 UTC from **3,901 draws** (1992-04-22 to 2026-12-30): 3,324 from powerball_com, 577 from archive_1992_1997._
+_Generated 2027-01-02 18:24 UTC from **3,901 draws** (1992-04-22 to 2026-12-30): 3,324 from powerball_com, 577 from archive_1992_1997._
 
 **Latest draw (2026-12-30):** 08 11 22 30 58  Powerball **10**
 

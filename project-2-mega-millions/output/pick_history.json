@@ -1437,5 +1437,94 @@
         "prize": "No"
       }
     ]
+  },
+  {
+    "draw_date": "2027-01-01",
+    "result": {
+      "date": "2027-01-01",
+      "white": [
+        15,
+        17,
+        21,
+        41,
+        69
+      ],
+      "ball": 4
+    },
+    "picks_made_after": "2026-12-29",
+    "tickets": [
+      {
+        "method": "Top scores",
+        "white": [
+          36,
+          43,
+          48,
+          51,
+          68
+        ],
+        "ball": 12,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted, no repeats",
+        "white": [
+          13,
+          32,
+          50,
+          55,
+          62
+        ],
+        "ball": 7,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted, no repeats",
+        "white": [
+          4,
+          15,
+          16,
+          20,
+          59
+        ],
+        "ball": 3,
+        "white_hits": [
+          15
+        ],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted, no repeats",
+        "white": [
+          2,
+          10,
+          42,
+          54,
+          63
+        ],
+        "ball": 16,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      },
+      {
+        "method": "Weighted, no repeats",
+        "white": [
+          33,
+          40,
+          53,
+          56,
+          66
+        ],
+        "ball": 10,
+        "white_hits": [],
+        "ball_hit": false,
+        "prize": "No"
+      }
+    ]
   }
 ]
